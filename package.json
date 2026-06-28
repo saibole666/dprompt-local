@@ -1,0 +1,14 @@
+{
+  "name": "dprompt-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "分镜台2.0 - 故事流程与分镜生成系统（本地版）",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd server && node index.js\" \"cd frontend && npx vite --host\"",
+    "start": "concurrently \"cd server && node index.js\" \"cd frontend && npx vite --host\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
